@@ -6,7 +6,7 @@
 
 ## First moves (both OSes)
 - Identity first: `whoami /priv` + `/groups` (Windows) or `id` (Linux).
-- Run the enum script (winPEAS / linPEAS) and actually *read* it.
+- Run the enum script (winPEAS / linPEAS) and actually *read* it. (usually won't run these scripts irl because of IDS)
 - Hunt config, source, and script files for secrets — including web dirs: `grep -rni password www 2>/dev/null`.
 
 ## ✓ Can do — Linux
