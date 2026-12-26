@@ -30,5 +30,3 @@
 
 ## The core drill
 Most privesc struggle isn't *spotting* the vector — it's *weaponizing* it. Build the personal vector→bridge list and the gap closes.
-
-**Rating (1–5):** ___
