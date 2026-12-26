@@ -16,5 +16,3 @@
 - Stopping at the first open port.
 - Skipping the version/default-cred check on a service I recognize.
 - Ignoring a weird high port because it looks unfamiliar — that's usually the way in.
-
-**Rating (1–5):** ___
