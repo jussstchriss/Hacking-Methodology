@@ -16,5 +16,3 @@
 
 ## The skill to drill
 Reading enum output *decisively* — which highlighted line is a real lead vs. noise — instead of waiting for something to jump out.
-
-**Rating (1–5):** ___
