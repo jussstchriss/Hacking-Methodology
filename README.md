@@ -14,8 +14,6 @@ My personal pentest process — authorized labs (HTB) only.
 | 4 | [Privilege escalation](04-privilege-escalation.md) | What runs with more power than me, and what's the *bridge*? |
 | 5 | [Post-exploitation](05-post-exploitation.md) | What did this access unlock? |
 
-Every target gets a copy of [`templates/target-notes.md`](templates/target-notes.md).
-
 ## How to read this repo
 Each phase splits into two lists:
 
